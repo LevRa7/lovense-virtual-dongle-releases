@@ -42,10 +42,8 @@
 
 - **Works directly with Lovense Connect** — Lovense Connect recognizes it as a real Lovense USB dongle.
 - **No physical Lovense dongle needed** — save money and never worry about losing or breaking the adapter.
-- **No third-party middleware** — connects natively over Windows BLE without Intiface Central.
 - **Silent background operation** — runs minimized in the Windows system tray and starts automatically with Windows.
 - **Offline resilience** — keeps working for up to **24 hours** if your internet connection drops (within your active license period).
-- **Instant license sync & auto-updates** — license activations apply in real time, and new versions install with one click.
 
 ---
 
